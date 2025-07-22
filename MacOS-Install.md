@@ -1,4 +1,4 @@
-Video instructions: https://odysee.com/@FaithBeam:1/Install-Stalker-GAMMA---MacOS%281%29:f
+Video instructions: https://youtu.be/CpzL95IRkQo
 
 1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
 2. Download GAMMA RC3 from [Stalker Gamma discord](https://discord.com/invite/stalker-gamma)
