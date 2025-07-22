@@ -1,4 +1,4 @@
-Video instructions: https://youtu.be/MqFxzjyfaEs
+Video instructions: https://youtu.be/pfT5-UcZyJw
 
 1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
 2. Download GAMMA RC3 from [Stalker Gamma discord](https://discord.com/invite/stalker-gamma)
