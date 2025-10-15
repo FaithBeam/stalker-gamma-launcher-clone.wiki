@@ -4,9 +4,9 @@ Video instructions: https://youtu.be/CpzL95IRkQo
 2. Download GAMMA RC3 from [Stalker Gamma discord](https://discord.com/invite/stalker-gamma)
 3. Download latest [stalker gamma clone](https://github.com/FaithBeam/stalker-gamma-launcher-clone/releases)
 4. Install [homebrew](https://brew.sh/)
-5. Install [Kegworks Winery](https://github.com/Kegworks-App/Kegworks)
-6. Create a bottle with Kegworks Winery
-7. Using Kegworks Winery Winetricks, install these dependencies:
+5. Install [Sikarugir](https://github.com/Sikarugir-App/Sikarugir)
+6. Create a bottle with Sikarugir
+7. Using Sikarugir Winetricks, install these dependencies:
     - d3dcompiler_43
     - d3dcompiler_47
     - d3dx10
