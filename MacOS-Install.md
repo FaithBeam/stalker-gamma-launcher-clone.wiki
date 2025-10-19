@@ -21,7 +21,7 @@ Video instructions: https://youtu.be/uEgdDoPa_wk
 12. Test run it
 13. Downgrade mod organizer
 14. First install initialization
-15. Install / Update GAMMA (2X_
+15. Install / Update GAMMA (2X)
     - 2nd time deselect:
         - Check MD5
         - Force git download
