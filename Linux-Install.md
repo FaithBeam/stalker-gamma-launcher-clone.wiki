@@ -7,7 +7,7 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
 5. Copy and merge stalker-gamma-gui contents into GAMMA RC3/.Grok's Modpack Installer
 6. Run stalker-gamma-gui.exe in lutris to create wineprefix 
 7. Configure game to:
-    - run stalker-gamma-gui.exe
+    - Executable: stalker-gamma-gui.exe
     - disable lutris runtime
     - (optional) increase DPI to make GUI larger
 8. winetricks:
