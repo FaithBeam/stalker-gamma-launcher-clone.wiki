@@ -20,9 +20,5 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
 9. Install GAMMA
     - Downgrade ModOrganizer
     - First Install Initialization
-    - Install/Update GAMMA (X2) ~45 minutes
-        - 2nd install deselect:
-            - Check MD5
-            - Force Git Download
-            - Force Zip Extraction
+    - Install/Update GAMMA ~45 minutes
 10. Play
