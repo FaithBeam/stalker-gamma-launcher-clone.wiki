@@ -1,4 +1,4 @@
-Video instructions: https://youtu.be/uEgdDoPa_wk
+Video instructions: https://youtu.be/jkBK1HTKzlk
 
 **PreRequisites**
 1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
