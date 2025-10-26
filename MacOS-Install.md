@@ -12,18 +12,17 @@ Video instructions: https://youtu.be/uEgdDoPa_wk
 1. Copy and merge stalker-gamma-gui contents into GAMMA RC3/.Grok's Modpack Installer
     - .Grok's Modpack Installer is a hidden folder, press CMD+Shift+. to see it
 2. Create a bottle with Sikarugir
-3. Using Sikarugir Winetricks, install these dependencies:
+3. Configure the bottle target to stalker-gamma-gui.exe
+4. Choose DXVK
+    - Do NOT use D3DMetal, you will not see reticles on 3d scopes
+5. Winetricks:
     - d3dcompiler_43
     - d3dcompiler_47
     - d3dx10
     - d3dx11_43
     - d3dx9
     - vcrun2022
-4. Choose DXVK
-    - Do NOT use D3DMetal, you will not see reticles on 3d scopes
-5. Set stalker-gamma-gui.exe as the bottle exe target
-6. Run the bottle
-7. Downgrade mod organizer
-8. First install initialization
-9. Install / Update GAMMA
-10. Play
+6. Install GAMMA:
+    - Downgrade ModOrganizer
+    - First Install Initialization (Select Anomaly folder)
+    - Install / Update GAMMA (~25 mins)
