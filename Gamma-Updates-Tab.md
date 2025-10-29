@@ -1,10 +1,10 @@
 When there are GAMMA updates:
 
-<img width="1491" height="1454" alt="image" src="https://github.com/user-attachments/assets/d7a36c25-9df3-4e43-8f9e-aece4293e0ae" />
+<img width="1080" height="1053" alt="Screenshot 2025-10-29 051803 (Custom)" src="https://github.com/user-attachments/assets/a6ea6fab-e332-430d-b3d7-1025138c13dc" />
 
 You can view those updates and a diff of the update if it is listed as "modified":
 
-<img width="1491" height="1454" alt="image" src="https://github.com/user-attachments/assets/71ed20a1-4e2d-42a1-b95c-808ab33f3f26" />
+<img width="1080" height="1053" alt="Screenshot 2025-10-29 051928 (Custom)" src="https://github.com/user-attachments/assets/775ace09-233b-4989-94a9-3251778ee255" />
 
 Double click an item to view the diff:
 
