@@ -1,4 +1,4 @@
-When there are GAMMA updates:
+When there are GAMMA addon updates:
 
 <img width="1080" height="1053" alt="Screenshot 2025-10-29 051803 (Custom)" src="https://github.com/user-attachments/assets/a6ea6fab-e332-430d-b3d7-1025138c13dc" />
 
