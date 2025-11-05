@@ -24,3 +24,35 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
     - First Install Initialization
     - Install/Update GAMMA ~25 minutes
 10. Play
+
+# Steam
+
+**Prerequisites**
+
+1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
+2. Download GAMMA RC3 from [Stalker Gamma discord](https://discord.com/invite/stalker-gamma)
+3. Download latest [stalker gamma clone](https://github.com/FaithBeam/stalker-gamma-launcher-clone/releases)
+4. Install Steam
+5. Install [Protontricks](https://github.com/Matoking/protontricks)
+
+**Install**
+
+1. Extract archives
+2. Copy and merge stalker-gamma-gui contents into GAMMA RC3/.Grok's Modpack Installer
+3. Add stalker-gamma-gui.exe in GAMMA RC3/.Grok's Modpack Installer as a non-steam game
+4. Set the compatibility mode for it as Proton 9-0.4
+5. Run stalker-gamma-gui.exe in Steam to create wineprefix 
+6. Use Protontricks to install these dependencies to the stalker-gamma-gui.exe prefix:
+    - d3dcompiler_43
+    - d3dcompiler_47
+    - d3dx10
+    - d3dx11_43
+    - d3dx9
+    - vcrun2022
+7. Install GAMMA
+    - Downgrade ModOrganizer
+    - First Install Initialization (Select Anomaly folder)
+    - Install/Update GAMMA ~25 minutes
+8. Play
+
+
