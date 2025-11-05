@@ -37,9 +37,9 @@ Video Instructions: https://youtu.be/v66hTjVfqpE
 4. Install Steam
 5. Install [Protontricks](https://github.com/Matoking/protontricks)
 6. Extract archives. Should look like this:
-  - Anomaly-1.5.3-Full.2
-  - GAMMA RC3
-  - stalker-gamma-gui.*
+    - Anomaly-1.5.3-Full.2
+    - GAMMA RC3
+    - stalker-gamma-gui.*
 
 **Install**
 
