@@ -56,5 +56,6 @@ Video Instructions: https://youtu.be/v66hTjVfqpE
     - First Install Initialization (Select Anomaly folder)
     - Install/Update GAMMA ~25 minutes
 8. Play
+9. In the Anomaly Launcher, reset the graphics settings and set it to Borderless Windowed
 
 
