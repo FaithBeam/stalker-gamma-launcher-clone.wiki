@@ -27,6 +27,8 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
 
 # Steam
 
+Video Instructions: https://youtu.be/v66hTjVfqpE
+
 **Prerequisites**
 
 1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
