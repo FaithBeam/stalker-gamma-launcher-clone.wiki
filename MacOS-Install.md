@@ -1,6 +1,6 @@
 Video instructions: https://youtu.be/jkBK1HTKzlk
 
-**Crossover will not work!**
+**Crossover is not supported because it is not easy to use Winetricks with its bottles**
 
 **PreRequisites**
 1. Download [Stalker Anomaly](https://www.moddb.com/mods/stalker-anomaly)
