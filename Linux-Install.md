@@ -22,7 +22,7 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
 9. Install GAMMA
     - Downgrade ModOrganizer
     - First Install Initialization
-    - Install/Update GAMMA ~25 minutes
+    - Full Install
 10. Play
 
 # Steam
@@ -57,7 +57,7 @@ Video Instructions: https://youtu.be/v66hTjVfqpE
 6. Install GAMMA
     - Downgrade ModOrganizer
     - First Install Initialization (Select Anomaly folder)
-    - Install/Update GAMMA ~25 minutes
+    - Full Install
 7. Play
 8. In the Anomaly Launcher, reset the graphics settings and set it to Borderless Windowed
 
