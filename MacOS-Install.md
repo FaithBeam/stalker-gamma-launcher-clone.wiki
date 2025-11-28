@@ -27,4 +27,4 @@ Video instructions: https://youtu.be/jkBK1HTKzlk
 6. Install GAMMA:
     - Downgrade ModOrganizer
     - First Install Initialization (Select Anomaly folder)
-    - Install / Update GAMMA (~25 mins)
+    - Full Install
