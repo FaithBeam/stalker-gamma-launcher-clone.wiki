@@ -25,6 +25,10 @@ Video instructions: https://youtu.be/-XkK5I2TSjg
     - Full Install
 10. Play
 
+## Notes
+
+If using 7z cli to extract any archive, use `7z x`. Do **NOT** use `7z e`.
+
 # Steam
 
 Video Instructions: https://youtu.be/v66hTjVfqpE
@@ -61,4 +65,6 @@ Video Instructions: https://youtu.be/v66hTjVfqpE
 7. Play
 8. In the Anomaly Launcher, reset the graphics settings and set it to Borderless Windowed
 
+## Notes
 
+If using 7z cli to extract any archive, use `7z x`. Do **NOT** use `7z e`.
